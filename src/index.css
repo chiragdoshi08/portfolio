@@ -406,11 +406,11 @@ button:disabled {
 
 .hero {
   display: grid;
-  grid-template-columns: 1.25fr 1fr;
+  grid-template-columns: 1.15fr 1fr;
   align-items: center;
   gap: 50px;
-  padding-top: 76px;
-  padding-bottom: 75px;
+  padding-top: 40px;
+  padding-bottom: 36px;
 }
 
 .hero-copy {
@@ -429,9 +429,9 @@ button:disabled {
 .hero h1 {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: clamp(52px,5.35vw,79px);
-  line-height: 1.045;
-  letter-spacing: -3.8px;
+  font-size: clamp(46px,4.6vw,66px);
+  line-height: 1.12;
+  letter-spacing: -2.7px;
   position: relative;
 }
 
@@ -456,18 +456,8 @@ h1 em,h2 em {
   transform: rotate(-3deg);
 }
 
-.hero-asterisk {
-  display: inline;
-  width: 58px;
-  height: 58px;
-  color: var(--accent);
-  margin-left: 28px;
-  vertical-align: middle;
-  stroke-width: 1.3;
-}
-
 .hero-description {
-  max-width: 425px;
+  max-width: 450px;
   font-size: 15px;
   line-height: 1.85;
   color: var(--muted);
@@ -476,38 +466,46 @@ h1 em,h2 em {
 
 .hero-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 28px;
   margin-top: 26px;
 }
 
-.hero-footnote {
-  font-size: 10px;
-  line-height: 2;
+.hero-credentials {
+  margin-top: 23px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.hero-credentials p:first-child {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.hero-credentials p + p {
+  margin-top: 5px;
   color: var(--muted);
-  margin-top: 28px;
 }
 
-.hero-footnote>span:first-child {
-  width: 5px;
-  height: 5px;
-  display: inline-block;
-  border-radius: 50%;
-  background: var(--accent);
-  margin-right: 6px;
-  vertical-align: 2px;
+.hero-credentials p > span:not(.status-dot) {
+  margin-inline: 5px;
 }
 
-.footnote-indent {
-  padding-left: 11px;
+.hero-story-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 26px;
 }
 
 .hero-visual {
   position: relative;
   padding: 12px 22px 0;
-  max-width: 470px;
+  max-width: 400px;
   width: 100%;
-  justify-self: end;
+  justify-self: center;
 }
 
 .photo-backing {
@@ -529,7 +527,7 @@ h1 em,h2 em {
 
 .hero-photo img {
   width: 100%;
-  height: 440px;
+  height: 365px;
   object-fit: cover;
   object-position: 50% 58%;
 }
@@ -543,63 +541,10 @@ h1 em,h2 em {
   padding: 17px 0;
 }
 
-.photo-note {
-  position: absolute;
-  right: -16px;
-  top: -34px;
-  color: var(--accent);
-  transform: rotate(9deg);
-  display: flex;
-  flex-direction: column;
-}
-
-.photo-note>span {
-  font-size: 9px;
-  letter-spacing: 2px;
-}
-
-.photo-note strong {
-  font-family: var(--font-display);
-  font-size: 30px;
-  font-style: italic;
-  font-weight: 400;
-}
-
-.photo-note svg {
-  width: 60px;
-  height: 30px;
-  transform: rotate(20deg);
-}
-
-.portrait-stamp {
-  position: absolute;
-  bottom: 18px;
-  left: -22px;
-  width: 109px;
-  height: 109px;
-  border-radius: 50%;
-  background: var(--accent);
-  color: var(--accent-fg);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  transform: rotate(-11deg);
-  box-shadow: 0 0 0 6px var(--bg);
-}
-
-.portrait-stamp span {
-  font-size: 9px;
-  line-height: 1.6;
-  letter-spacing: 1.1px;
-  text-align: center;
-}
-
 .career-ribbon {
   display: flex;
   align-items: center;
-  padding-block: 27px;
+  padding-block: 22px;
   border-block: 1px solid var(--line);
   gap: 38px;
 }
@@ -620,15 +565,48 @@ h1 em,h2 em {
 
 .career-ribbon>div {
   display: flex;
-  justify-content: space-between;
   flex: 1;
-  gap: 20px;
+  min-width: 0;
 }
 
 .career-ribbon a {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  flex: 1;
+  gap: 24px;
+  padding-right: 16px;
+}
+
+.career-ribbon a:last-child {
+  flex: 0 0 auto;
+  padding-right: 0;
+}
+
+.career-ribbon a::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--line);
+}
+
+.career-ribbon a:last-child::before {
+  display: none;
+}
+
+.career-ribbon a::after {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
 }
 
 .career-ribbon a>span {
@@ -647,6 +625,10 @@ h1 em,h2 em {
 
 .section-space {
   padding-block: 88px;
+}
+
+.editorial-page > #work {
+  padding-top: 48px;
 }
 
 .section-heading {
@@ -2009,7 +1991,7 @@ h2 {
 
 @media(min-width:1500px) {
   .hero {
-    padding-block: 95px;
+    padding-block: 44px;
   }
 }
 
@@ -2021,23 +2003,16 @@ h2 {
     gap: 28px;
   }
   .hero h1 {
-    font-size: 60px;
+    font-size: 52px;
   }
   .hero-photo img {
-    height: 395px;
-  }
-  .hero-asterisk {
-    width: 44px;
-    margin-left: 15px;
+    height: 340px;
   }
   .career-ribbon {
     gap: 25px;
   }
   .career-ribbon strong {
     font-size: 10px;
-  }
-  .career-ribbon>div {
-    gap: 12px;
   }
   .ask-layout {
     gap: 45px;
@@ -2071,15 +2046,12 @@ h2 {
   .hero-visual {
     padding-right: 12px;
   }
-  .photo-note {
-    right: -5px;
-  }
   .contact-banner {
     padding: 40px;
   }
 }
 
-@media(max-width:800px) {
+@media(max-width:1000px) {
   .desktop-nav {
     display: none;
   }
@@ -2099,14 +2071,17 @@ h2 {
     font-size: 14px;
     border-top: 1px solid var(--line);
   }
+}
+
+@media(max-width:800px) {
   .hero {
     grid-template-columns: 1fr 1fr;
     gap: 24px;
-    padding-block: 55px;
+    padding-block: 36px;
   }
   .hero h1 {
-    font-size: 48px;
-    letter-spacing: -2px;
+    font-size: 40px;
+    letter-spacing: -1.8px;
   }
   .hero-description {
     font-size: 13px;
@@ -2119,23 +2094,8 @@ h2 {
     flex-direction: column;
     gap: 20px;
   }
-  .hero-footnote {
-    font-size: 9px;
-  }
   .hero-visual {
     padding-inline: 0;
-  }
-  .photo-note {
-    top: -48px;
-  }
-  .portrait-stamp {
-    width: 82px;
-    height: 82px;
-    left: -17px;
-    bottom: 5px;
-  }
-  .portrait-stamp span {
-    font-size: 7px;
   }
   .hero-photo figcaption {
     font-size: 9px;
@@ -2150,10 +2110,6 @@ h2 {
   }
   .career-ribbon>p>span {
     margin-left: 8px;
-  }
-  .career-ribbon>div {
-    flex-wrap: wrap;
-    gap: 17px;
   }
   .section-space {
     padding-block: 60px;
@@ -2288,16 +2244,16 @@ h2 {
   }
   .hero {
     grid-template-columns: 1fr;
-    gap: 60px;
-    padding-top: 36px;
-    padding-bottom: 43px;
+    gap: 28px;
+    padding-top: 28px;
+    padding-bottom: 28px;
   }
   .hero .eyebrow {
     margin-bottom: 25px;
     font-size: 9px;
   }
   .hero h1 {
-    font-size: clamp(43px,10.8vw,65px);
+    font-size: clamp(36px,8.7vw,50px);
     letter-spacing: -2.4px;
   }
   .hero-intro {
@@ -2320,10 +2276,6 @@ h2 {
   .hero-actions .text-link {
     font-size: 12px;
   }
-  .hero-footnote {
-    font-size: 10px;
-    margin-top: 21px;
-  }
   .hero-visual {
     width: 88%;
     margin-inline: auto;
@@ -2336,16 +2288,6 @@ h2 {
   .hero-photo figcaption {
     font-size: 10px;
   }
-  .photo-note {
-    right: -18px;
-    top: -36px;
-  }
-  .portrait-stamp {
-    width: 92px;
-    height: 92px;
-    left: -24px;
-    bottom: 6px;
-  }
   .photo-backing {
     inset: 10px -7px 30px 8px;
   }
@@ -2353,12 +2295,30 @@ h2 {
     padding-block: 23px;
   }
   .career-ribbon>div {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 20px 8px;
+    flex-direction: column;
+  }
+  .career-ribbon a {
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    min-height: 48px;
+    padding: 0 0 0 22px;
+  }
+  .career-ribbon a::before {
+    top: 24px;
+    bottom: -24px;
+    left: 3px;
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+  .career-ribbon a>span {
+    min-width: 30px;
+    font-size: 11px;
   }
   .career-ribbon strong {
-    font-size: 10px;
+    font-size: 12px;
   }
   .career-ribbon>p {
     font-size: 8px;
@@ -2667,7 +2627,7 @@ h2 {
     padding: 8px;
   }
   .hero h1 {
-    font-size: 37px;
+    font-size: 32px;
   }
   .hero-actions {
     gap: 15px;

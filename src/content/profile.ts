@@ -42,7 +42,7 @@ export const profile = {
   intro:
     "Hi, I'm Chirag. I build and scale businesses — and these days I spend most of my time bringing Generative AI into how they actually run.",
   summary:
-    "Strategy and operations leader with 13+ years building and scaling businesses across India — consumer technology, healthcare, retail and real estate. I've owned an ₹80Cr+ monthly P&L and led organisations of 600+ people, partnering with senior leadership to turn business priorities into expansion plans, operating models and cross-functional execution. I set up KPI dashboards, operating reviews and scalable processes across multi-city businesses, and now lead enterprise transformation and GenAI adoption across three M3M Group companies.",
+    "Strategy and operations leader with 12+ years building and scaling businesses across India — consumer technology, healthcare, retail and real estate. I've owned an ₹80Cr+ monthly P&L and led organisations of 600+ people, partnering with senior leadership to turn business priorities into expansion plans, operating models and cross-functional execution. I set up KPI dashboards, operating reviews and scalable processes across multi-city businesses, and now lead enterprise transformation and GenAI adoption across three M3M Group companies.",
   currently:
     "AI Transformation Lead in the Management Office at M3M India, leading enterprise-wide business transformation and GenAI adoption across three group companies. Completed the one-year MBA (PGPX) at IIM Ahmedabad in 2026, graduating in the top 5% of the batch.",
   focusAreas: [
@@ -53,7 +53,7 @@ export const profile = {
     "Operating-model design",
   ],
   // Identity line for the Classic hero: a point of view, not a job title (Warikoo's "awareness is everything").
-  identity: "I build businesses. Now I build with AI.",
+  identity: "I help businesses put AI to work.",
   // Four words that describe the person, shown as a strip under the identity line.
   fourWords: ["Operator", "Product", "AI", "Advisor"],
   // Offer-led headline used by the Desktop readme (the chat keeps the friendlier intro).
@@ -91,7 +91,7 @@ export const mottos: Motto[] = [
 
 /** The career as a ribbon of chapters — shown instead of a scoreboard of numbers. */
 export type Chapter = { year: string; name: string; note: string; roleId?: string };
-export const journeyLine = "Thirteen years, seven chapters: from dealer networks to enterprise AI.";
+export const journeyLine = "Twelve-plus years, seven chapters: from dealer networks to enterprise AI.";
 export const journey: Chapter[] = [
   { year: "2013", name: "General Motors", note: "After-sales", roleId: "gm" },
   { year: "2015", name: "OYO Rooms", note: "Market P&L", roleId: "oyo" },
@@ -104,7 +104,7 @@ export const journey: Chapter[] = [
 
 /** Quick-scan facts (kept for the terminal's whoami; no longer shown as a strip). */
 export const glance: Metric[] = [
-  { value: "13+ yrs", label: "Building & scaling businesses" },
+  { value: "12+ yrs", label: "Building & scaling businesses" },
   { value: "₹80Cr+", label: "Monthly P&L owned" },
   { value: "600+", label: "People led" },
   { value: "300+", label: "GenAI users at M3M" },

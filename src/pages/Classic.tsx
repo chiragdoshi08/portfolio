@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowDown, ArrowRight, ArrowUpRight, Asterisk, Send, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Send, Sparkles } from "lucide-react";
 import { journey, profile, projects } from "../content/profile";
 import { ContactBanner, SectionHeading, WorkCard } from "../components/Editorial";
 const selected = ["ai-land-deal-engine", "pharmeasy-quick-commerce", "conversational-portfolio"];
@@ -19,20 +19,19 @@ export default function Classic() {
         <p className="eyebrow">
           <span className="status-dot" /> OPERATOR. BUILDER. ADVISOR.</p>
         <p className="hero-intro">Hi, I’m Chirag.</p>
-        <h1>I build businesses.<br />Now I build<br />
-          <em>with AI.</em>
-          <Asterisk className="hero-asterisk" aria-hidden="true" />
+        <h1>I help businesses<br />
+          <em>put AI to work.</em>
         </h1>
-        <p className="hero-description">Thirteen years turning complex problems into businesses that work. Today, bringing that same operator’s instinct to AI.</p>
+        <p className="hero-description">I help teams turn slow processes into useful AI tools — from faster decisions to everyday workflow automation.</p>
+        <div className="hero-credentials">
+          <p><span className="status-dot" aria-hidden="true" />Leading AI transformation at M3M</p>
+          <p>12+ years building businesses <span aria-hidden="true">·</span> IIM Ahmedabad</p>
+        </div>
         <div className="hero-actions">
           <Link className="button button-dark" to="/work">Explore my work <ArrowUpRight size={17} />
           </Link>
           <Link className="text-link" to="/consulting">Work with me <ArrowRight size={17} />
           </Link>
-        </div>
-        <div className="hero-footnote">
-          <span /> Currently leading AI transformation at M3M<br />
-          <span className="footnote-indent">IIM Ahmedabad PGPX · Gurgaon, India</span>
         </div>
       </div>
       <div className="hero-visual">
@@ -41,16 +40,8 @@ export default function Classic() {
           <img src={profile.aboutPhoto} alt="Chirag Doshi travelling in the mountains" width={900} height={1200} fetchPriority="high" />
           <figcaption>A little perspective, away from the spreadsheets.</figcaption>
         </figure>
-        <div className="photo-note">
-          <span>ALWAYS</span>
-          <strong>curious.</strong>
-          <svg viewBox="0 0 70 36" aria-hidden="true">
-            <path d="M2 4 Q20 38 62 17 M48 14 L65 17 L54 30" fill="none" stroke="currentColor" strokeWidth="2" />
-          </svg>
-        </div>
-        <Link to="/about" className="portrait-stamp">
-          <span>MORE THAN<br />A JOB TITLE</span>
-          <ArrowUpRight size={23} />
+        <Link to="/about" className="text-link hero-story-link">
+          My story, beyond the work <ArrowRight size={16} />
         </Link>
       </div>
     </section>

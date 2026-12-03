@@ -4,7 +4,7 @@ export const pageMeta: Record<string, {
   title: string;
   description: string;
 }> = {
-  "/": { title: "Chirag Doshi — Operator, Builder & AI Advisor", description: "I build businesses. Now I build with AI. Explore Chirag Doshi’s work, career stories and practical advisory services in AI, operations and growth." },
+  "/": { title: "Chirag Doshi — Operator, Builder & AI Advisor", description: "I help businesses put AI to work. Explore Chirag Doshi’s work, career stories and practical advisory services in AI, operations and growth." },
   "/work": { title: "Work & Case Studies — Chirag Doshi", description: "Business launches, operational turnarounds and tools built with AI. Explore the problems, decisions and outcomes behind Chirag Doshi’s work." },
   "/about": { title: "My Story — Chirag Doshi", description: "From General Motors and OYO to healthcare at scale, IIM Ahmedabad and AI transformation at M3M. The person and experience behind the work." },
   "/chat": { title: "Ask About My Work — Chirag Doshi", description: "A profile that answers back. Ask about Chirag Doshi’s career, AI projects, operating experience and consulting services." },

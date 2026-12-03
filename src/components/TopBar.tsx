@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
 import { useTheme } from "../store/theme";
-const links = [{ to: "/work", label: "The work" }, { to: "/about", label: "My story" }, { to: "/chat", label: "Ask me" }, { to: "/lab", label: "The lab" }];
+const links = [{ to: "/about", label: "My story" }, { to: "/work", label: "My work" }, { to: "/chat", label: "Ask about me" }, { to: "/lab", label: "Tools & experiments" }];
 export default function TopBar() {
   const { dark, toggle } = useTheme();
   const { pathname } = useLocation();
